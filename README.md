@@ -20,4 +20,4 @@ Gray color paints every tile hovered over.
 
 ---
 _Project is a part of <a href="https://www.theodinproject.com">The Odin Project</a> curriculum_
-_Checkout more of my TOP submissions: <a href="https://github.com/zzelitt/odin-project">github.com/zzelitt/odin-project</a>_
+_Checkout more of my TOP submissions: <a href="https://github.com/zzelitt/odin-projects">github.com/zzelitt/odin-project</a>_
